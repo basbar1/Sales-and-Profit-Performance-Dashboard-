@@ -57,8 +57,8 @@ Power BI Desktop · DAX · Data Visualization · Data Analysis
 
 ## How to use
 
-1. Download `Sales_Profit_Dashboard.pbix` from this repository.
-2. Open it in **Power BI Desktop** (Windows).
+1. Download `Sales_Profit_Dashboard.csv` from this repository.
+2. Open it in **MicrosoftExcel** (Windows).
 3. Use the year and month slicers to explore the data.
 
 ## Repository contents
