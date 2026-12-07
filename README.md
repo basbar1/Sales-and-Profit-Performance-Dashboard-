@@ -70,4 +70,4 @@ Power BI Desktop · DAX · Data Visualization · Data Analysis
 ## Author
 
 **[AbdallahBasbar]**
-[LinkedIn link] · [Freelancer profile link]
+[https://www.linkedin.com/in/abdallahbadraldin] · [Freelancer profile link]
